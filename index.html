@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traffic Accident Data Analysis | PRODIGY_DS_05</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">🚗 Traffic Accident Analysis</div>
+            <ul class="nav-links">
+                <li><a href="#overview">Overview</a></li>
+                <li><a href="#dataset">Dataset</a></li>
+                <li><a href="#analysis">Analysis</a></li>
+                <li><a href="#conclusions">Conclusions</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Traffic Accident Data Analysis</h1>
+            <p>Comprehensive analysis of US traffic accidents to identify patterns, hotspots, and contributing factors</p>
+            <div class="hero-stats">
+                <div class="stat-box">
+                    <h3>7.7M+</h3>
+                    <p>Accident Records</p>
+                </div>
+                <div class="stat-box">
+                    <h3>49</h3>
+                    <p>States Covered</p>
+                </div>
+                <div class="stat-box">
+                    <h3>2016-2023</h3>
+                    <p>Time Period</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Overview Section -->
+    <section id="overview" class="overview">
+        <div class="container">
+            <h2>Project Overview</h2>
+            <p>This project analyzes traffic accident data to understand patterns related to road conditions, weather, and time of day. The analysis includes data cleaning, exploratory data analysis (EDA), and visualization of accident hotspots and contributing factors.</p>
+            <div class="overview-grid">
+                <div class="overview-item">
+                    <h3>📊 Data Cleaning</h3>
+                    <p>Removed null values, dropped irrelevant columns, and handled missing data using mode imputation for categorical variables.</p>
+                </div>
+                <div class="overview-item">
+                    <h3>🔍 Exploratory Analysis</h3>
+                    <p>Analyzed accident distribution by city, state, severity, year, time of day, and weather conditions.</p>
+                </div>
+                <div class="overview-item">
+                    <h3>📈 Visualization</h3>
+                    <p>Created comprehensive charts and maps to identify patterns and geographical hotspots.</p>
+                </div>
+                <div class="overview-item">
+                    <h3>💡 Insights</h3>
+                    <p>Derived actionable insights for improving road safety measures and urban planning.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dataset Section -->
+    <section id="dataset" class="dataset">
+        <div class="container">
+            <h2>Dataset Description</h2>
+            <p>The dataset is a comprehensive collection of traffic accident data from the United States, covering multiple attributes and contributing factors.</p>
+            
+            <div class="dataset-info">
+                <h3>Key Attributes (47 total)</h3>
+                <div class="attributes-grid">
+                    <div class="attribute">
+                        <strong>ID</strong>
+                        <p>Unique identifier of accident record</p>
+                    </div>
+                    <div class="attribute">
+                        <strong>Severity (1-4)</strong>
+                        <p>Impact level on traffic flow</p>
+                    </div>
+                    <div class="attribute">
+                        <strong>Start_Time & End_Time</strong>
+                        <p>Accident duration in local timezone</p>
+                    </div>
+                    <div class="attribute">
+                        <strong>Location Data</strong>
+                        <p>Lat/Lng coordinates, address, city, state</p>
+                    </div>
+                    <div class="attribute">
+                        <strong>Distance(mi)</strong>
+                        <p>Road extent affected by accident</p>
+                    </div>
+                    <div class="attribute">
+                        <strong>Weather Data</strong>
+                        <p>Temperature, humidity, conditions, visibility</p>
+                    </div>
+                    <div class="attribute">
+                        <strong>POI Annotations</strong>
+                        <p>Amenities, bumps, crossings, junctions, etc.</p>
+                    </div>
+                    <div class="attribute">
+                        <strong>Daylight Info</strong>
+                        <p>Sunrise/sunset, twilight periods</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="data-source">
+                <p><strong>Source:</strong> <a href="https://www.kaggle.com/datasets/sobhanmoosavi/us-accidents" target="_blank">Kaggle - US Accidents Dataset</a></p>
+                <p><strong>Period:</strong> February 2016 - March 2023</p>
+                <p><strong>Collection Method:</strong> Multiple APIs providing streaming traffic incident data from government agencies, law enforcement, and traffic sensors</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Analysis Section -->
+    <section id="analysis" class="analysis">
+        <div class="container">
+            <h2>Key Findings & Analysis</h2>
+            
+            <div class="findings-grid">
+                <div class="finding-card">
+                    <div class="finding-icon">🏙️</div>
+                    <h3>City-wise Distribution</h3>
+                    <ul>
+                        <li><strong>Highest:</strong> Miami - highest accident concentration</li>
+                        <li><strong>Contributing Factors:</strong> High population density, traffic volume</li>
+                        <li><strong>Lowest:</strong> Star Junction, Stromsburg</li>
+                        <li><strong>Pattern:</strong> Urban areas show higher accident rates</li>
+                    </ul>
+                </div>
+
+                <div class="finding-card">
+                    <div class="finding-icon">📍</div>
+                    <h3>State-wise Distribution</h3>
+                    <ul>
+                        <li><strong>Highest:</strong> California - extensive network, high traffic</li>
+                        <li><strong>Contributing Factors:</strong> Large population, expansive road network</li>
+                        <li><strong>Lowest:</strong> South Dakota (SD)</li>
+                        <li><strong>Pattern:</strong> Population density correlates with accidents</li>
+                    </ul>
+                </div>
+
+                <div class="finding-card">
+                    <div class="finding-icon">📅</div>
+                    <h3>Yearly Trends</h3>
+                    <ul>
+                        <li><strong>Peak Year:</strong> 2021 - highest accident rates</li>
+                        <li><strong>Observation:</strong> Potential increase in traffic or reporting changes</li>
+                        <li><strong>Trend:</strong> Consistent pattern across years</li>
+                        <li><strong>Implication:</strong> Growing traffic congestion concerns</li>
+                    </ul>
+                </div>
+
+                <div class="finding-card">
+                    <div class="finding-icon">⚠️</div>
+                    <h3>Accident Severity</h3>
+                    <ul>
+                        <li><strong>Distribution:</strong> 4 severity levels (1-4)</li>
+                        <li><strong>Most Common:</strong> Level 2 (moderate severity)</li>
+                        <li><strong>Implication:</strong> Most accidents have moderate impact</li>
+                        <li><strong>Pattern:</strong> Few extreme severity incidents</li>
+                    </ul>
+                </div>
+
+                <div class="finding-card">
+                    <div class="finding-icon">🌤️</div>
+                    <h3>Weather Conditions</h3>
+                    <ul>
+                        <li><strong>Most Common:</strong> Fair weather conditions</li>
+                        <li><strong>Key Insight:</strong> Weather isn't primary factor</li>
+                        <li><strong>Contributing Factors:</strong> Driver behavior, congestion more influential</li>
+                        <li><strong>Implication:</strong> Focus on human factors</li>
+                    </ul>
+                </div>
+
+                <div class="finding-card">
+                    <div class="finding-icon">⏰</div>
+                    <h3>Time of Day Analysis</h3>
+                    <ul>
+                        <li><strong>Peak Period:</strong> Morning hours</li>
+                        <li><strong>Contributing Factors:</strong> Rush hour traffic (6-12 AM)</li>
+                        <li><strong>Secondary Peak:</strong> Evening rush hour</li>
+                        <li><strong>Implication:</strong> Commute times are critical periods</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Conclusions Section -->
+    <section id="conclusions" class="conclusions">
+        <div class="container">
+            <h2>Conclusions & Recommendations</h2>
+            
+            <div class="recommendations">
+                <div class="rec-item">
+                    <h3>1. Urban Traffic Management</h3>
+                    <p>Focus safety initiatives in high-density urban areas like Miami and California. Implement intelligent traffic control systems and real-time monitoring.</p>
+                </div>
+
+                <div class="rec-item">
+                    <h3>2. Rush Hour Interventions</h3>
+                    <p>Concentrate resources during morning and evening peak hours (6-12 AM, 4-7 PM). Deploy additional traffic enforcement and emergency response units.</p>
+                </div>
+
+                <div class="rec-item">
+                    <h3>3. Driver Behavior Focus</h3>
+                    <p>Since weather isn't the primary factor, prioritize driver education and enforcement. Address speeding, distracted driving, and aggressive behavior.</p>
+                </div>
+
+                <div class="rec-item">
+                    <h3>4. Infrastructure Development</h3>
+                    <p>Invest in road safety infrastructure in accident hotspots. Improve road design, signage, and traffic flow optimization.</p>
+                </div>
+
+                <div class="rec-item">
+                    <h3>5. Data-Driven Policy</h3>
+                    <p>Use these insights to inform urban planning and safety policies. Implement evidence-based interventions in identified high-risk areas.</p>
+                </div>
+
+                <div class="rec-item">
+                    <h3>6. Public Awareness</h3>
+                    <p>Launch targeted safety campaigns during peak accident periods. Educate commuters about safer driving practices.</p>
+                </div>
+            </div>
+
+            <div class="impact-box">
+                <h3>Expected Impact</h3>
+                <p>By implementing these recommendations, communities can expect to reduce accident frequency and severity, improving overall road safety. The data-driven approach ensures resources are allocated where they'll have the greatest impact.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="statistics">
+        <div class="container">
+            <h2>Data Summary</h2>
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number">7.7M+</div>
+                    <div class="stat-label">Total Records</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">49</div>
+                    <div class="stat-label">States Analyzed</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">7 Years</div>
+                    <div class="stat-label">Time Coverage</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">47</div>
+                    <div class="stat-label">Data Attributes</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Section -->
+    <section class="technology">
+        <div class="container">
+            <h2>Technology Stack</h2>
+            <div class="tech-grid">
+                <div class="tech-item">
+                    <h4>Data Processing</h4>
+                    <p>Python, Pandas, NumPy</p>
+                </div>
+                <div class="tech-item">
+                    <h4>Visualization</h4>
+                    <p>Matplotlib, Seaborn</p>
+                </div>
+                <div class="tech-item">
+                    <h4>Analysis</h4>
+                    <p>Exploratory Data Analysis (EDA), Statistical Analysis</p>
+                </div>
+                <div class="tech-item">
+                    <h4>Tools</h4>
+                    <p>Jupyter Notebook, Python 3.11</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Traffic Accident Data Analysis | PRODIGY_DS_05</p>
+            <p>Data Source: <a href="https://www.kaggle.com/datasets/sobhanmoosavi/us-accidents" target="_blank">Kaggle</a></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
