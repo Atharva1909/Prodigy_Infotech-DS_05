@@ -84,7 +84,6 @@ This analysis highlights key patterns in traffic accident data, such as high acc
 ## Contact Information
 For any inquiries or feedback regarding this project, please contact:
 
-- <a href="https://www.linkedin.com/in/tufan-kundu-577945221/">Tufan Kundu (LinkedIn)</a>
-- Email: tufan.kundu11@gmail.com
+- Email: atharvapravin2004@gmail.com
 
 
